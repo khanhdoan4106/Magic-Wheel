@@ -1,0 +1,10 @@
+{
+  "name": "Magic Wheel",
+  "short_name": "Magic Wheel",
+  "description": "Random name picker, team splitter and draw history",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f1fb",
+  "theme_color": "#3b2fb3",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
