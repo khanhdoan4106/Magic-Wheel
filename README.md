@@ -1,13 +1,16 @@
 # Magic Wheel
 
-🎡 **[Live demo](https://khanhdoan4106.github.io/Magic-Wheel/)**
-
 A random name picker in the spirit of Wheel of Names, with a few extras: last one left, take turns, elimination mode, multi-pick, a team splitter, history and saved lists.
+
+## [▶ Open the live demo](https://khanhdoan4106.github.io/Magic-Wheel/)
+
+[![Magic Wheel with ten names, ready to spin](docs/screenshot.png)](https://khanhdoan4106.github.io/Magic-Wheel/)
 
 The app is a single `index.html` file with no build step and no dependencies apart from Google Fonts. `sw.js` and `manifest.webmanifest` only add offline use and installing.
 
 ## Run it
 
+- Use the [live demo](https://khanhdoan4106.github.io/Magic-Wheel/), or
 - Open `index.html` in any modern browser, or
 - Host it on GitHub Pages: **Settings → Pages → Deploy from a branch → `main` / root**.
 
